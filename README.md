@@ -32,8 +32,7 @@ Road_Damage_Vehicle_Detection/
 │   └── index.html                      # Web UI frontend
 ├── models/
 │   ├── vehicle_bd_yolo26n/             # Trained YOLO26n (17 BD classes) + OpenVINO + analytics
-│   ├── road_damage_unified_yolo26n/    # Trained YOLO26n (4 CRDDC classes) + OpenVINO + analytics
-│   └── road_damage_rdd2022_yolov8n/    # Pretrained RDD2022 YOLOv8n (4 classes) + OpenVINO
+│   └── road_damage_unified_yolo26n/    # Trained YOLO26n (4 CRDDC classes) + OpenVINO + analytics
 ├── notebooks/                          # Colab & Kaggle EDA, training, and OpenVINO export notebooks
 ├── media/                              # Sample dashcam/road videos
 ├── docs/                               # Project documentation
@@ -49,7 +48,6 @@ Road_Damage_Vehicle_Detection/
 |---|---|---|---|---|---|
 | **Local BD Vehicle (Nafiz)** | `YOLO26n` | 17 BD classes | `0.8595` (44 epochs) | `0.6383` | `.pt`, OpenVINO FP32, OpenVINO INT8 |
 | **Trained Unified RDD (Nafiz)** | `YOLO26n` | 4 CRDDC classes (`D00`, `D10`, `D20`, `D40`) | `0.6304` (50 epochs) | `0.3292` | `.pt`, OpenVINO FP32, OpenVINO INT8 |
-| **Pretrained RDD2022 Global** | `YOLOv8n` | 4 RDD2022 classes | — | — | `.pt`, OpenVINO FP32 |
 
 ---
 
